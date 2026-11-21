@@ -32,19 +32,17 @@ Olha cada arquivo da pasta e move para a subpasta certa, de acordo com a extens�
 2. **Teste primeiro.** Rode `python criar_teste.py` para criar a pasta
    `teste_downloads` com arquivos vazios de mentira.
 3. Rode `python organizador.py`. Por padrão ele organiza a pasta de teste.
-4. Para organizar outra pasta, troque esta linha no `organizador.py`:
+4. Para organizar outra pasta, troque esta linha no `organizador.py` (por exemplo, por `Path.home() / "Downloads"`):
 
 ```python
-   pasta = Path.home() / "teste_downloads"
+pasta = Path.home() / "teste_downloads"
 ```
-
-   Por exemplo, `Path.home() / "Downloads"`.
 
 > Atenção: mover arquivos não tem "desfazer". Teste na pasta de mentira antes.
 
 ## Status
 
-Em desenvolvimento. Este é meu primeiro projeto em Python.
+Funciona na pasta de teste. É meu primeiro projeto em Python, feito para aprender o básico da linguagem.
 
 ## O que eu quero melhorar depois
 
