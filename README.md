@@ -42,7 +42,7 @@ pasta = Path.home() / "teste_downloads"
 
 ## Status
 
-Funciona na pasta de teste. É meu primeiro projeto em Python, feito para aprender o básico da linguagem.
+Funciona na pasta de teste. Foi o meu primeiro projeto em Python.
 
 ## O que eu quero melhorar depois
 
